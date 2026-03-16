@@ -1,0 +1,4 @@
+# RandomKindness - 随机善意生成器
+# 本项目仅使用 Python 标准库，无需额外依赖
+
+# Python 3.8+ required
